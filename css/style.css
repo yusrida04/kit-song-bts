@@ -1,0 +1,219 @@
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  user-select: none;
+  
+}
+body{
+  background:
+    radial-gradient(
+      circle at top left,
+      #84317c9f 0%,
+      transparent 40%
+    ),
+
+    radial-gradient(
+      circle at bottom right,
+      #8c2ec2 0%,
+      transparent 40%
+    ),
+
+    #5D2F77;
+    font-family: Exo, sans-serif;
+}
+button{
+  border:none;
+  background: transparent;
+}
+.container{
+  width:100%;
+  max-width:1400px;
+
+  margin:auto;
+  padding:50px;
+}
+
+
+.wrapper {
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  
+}
+.borahe{
+  text-align: center;
+  border: 1px solid #c084fc;
+  padding: 5px 10px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  border-radius: 8px;
+  color: #b47aff;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 0.0625em 0.0625em, rgba(0, 0, 0, 0.25) 0px 0.125em 0.5em, rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset;
+} 
+
+.judul{
+  font-size: clamp(3rem, 5vw, 6rem);
+  text-align: center;
+  margin: 10px;
+  color: #f6eeff;
+  font-weight:900;
+}
+
+.soundboard{
+  	place-self: center;
+	background: linear-gradient(90deg, rgb(173, 0, 182), rgb(162, 0, 255), rgb(173, 0, 182)) -100%/ 200%;
+	/* being excessively careful with compat, 
+	 * though this has been supported unprefixed and 
+	 * in the shorthand across major browsers for a while;
+	 * but it catches the latest browser versions supported 
+	 * on Wndows XP, 7 and 8; yeah, they exist in 2025 */
+	-webkit-background-clip: text;
+	        background-clip: text;
+	/* use color, don't use -webkit-text-fill-color anymore, 
+	 * was meant to solve a problem we haven't had in years */
+	color: transparent;
+	font: 900 clamp(2em, 10vw, 10em) exo, sans-serif;
+  font-size: clamp(3rem, 5vw, 6rem);
+  filter:
+      drop-shadow(0 0 10px rgb(249, 138, 255))
+      drop-shadow(0 0 20px rgba(213, 141, 255, 0.3));
+  -webkit-text-stroke: 0.3px #f8d4ff;
+	animation: shimmer 2s linear infinite
+  
+}
+
+@keyframes shimmer { to { background-position: 100% } }
+
+.deskripsi{
+  text-align: center;
+  margin: 10px;
+  color: #d3aefe;
+}
+
+
+
+.title{
+  text-align: center;
+}
+
+#selectField {
+  width: 100%;
+  padding: 15px 20px;
+  margin: 10px;
+  background: #5D2F77;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  border: 1px solid #8f63a8;
+  color: #d3aefe;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+#selectField i {
+  width: 12px;
+  transition: transform 0.5s;
+}
+#list {
+  width: 100%;
+  border-radius: 6px;
+  overflow: visible;
+}
+.options {
+  width: 100%;
+  padding: 15px 20px;
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  border: 1px solid #8f63a8;
+  border-radius: 8px;
+  display: flex;
+  margin: 10px;
+  background-color: #5D2F77;
+  color: #d3aefe;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.options i {
+  font-size: 25px;
+  position: absolute;
+  top: 12px;
+  left: 25px;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  
+}
+
+.options:hover {
+  background: rgba(255, 255, 255, 0.7);
+}
+.hide {
+  display: none;
+}
+.rotate {
+  transform: rotate(180deg);
+}
+
+.grid-song {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:40px;
+  margin:50px auto;
+}
+
+.song {
+  position: relative;
+  width: 100%;
+  max-width: 250px;
+  height: 320px;
+  padding: 25px;
+  background: #5D2F77;
+  border-radius: 30px;
+  border: 1px solid #8f63a8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: rgba(17, 17, 26, 0.05) 0px 4px 16px, rgba(17, 17, 26, 0.05) 0px 8px 32px;
+}
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.year{
+    font-size:14px;
+    opacity:.8;
+    color: #d5b2fd;
+}
+
+.top i{
+    font-size:28px;
+    color:#c084fc;
+}
+
+/* huruf besar */
+.letter{
+    font-size:90px;
+    text-align:center;
+    font-weight:700;
+
+    color: #FFACAC;
+    filter:
+    drop-shadow(
+      0 0 20px #c084fc
+    );
+}
+
+/* judul */
+.title{
+    font-size:20px;
+    font-weight:600;
+    color: #f6eeff;
+}
